@@ -15,7 +15,6 @@ Features
 2. Decrypt files
 3. Hash files
 4. C modular project
-5. GitHub portfolio ready
 
 
 ---
